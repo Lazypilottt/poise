@@ -1,8 +1,10 @@
+<p align="center">
+  <img src="docs/banner.svg" alt="Poise: a mock-interview coach for voice and posture" width="100%">
+</p>
+
 <div align="center">
 
 <img src="static/img/logo.svg" width="64" alt="Poise logo" />
-
-# Poise
 
 **Practise interviews on camera and get instant feedback on how you speak and how you present yourself.**
 
