@@ -6,5 +6,5 @@ gunicorn>=22.0
 
 # Analysis
 praat-parselmouth==0.4.4
-mediapipe==0.10.14
+mediapipe==0.10.21
 numpy<2
