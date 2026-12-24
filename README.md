@@ -38,6 +38,12 @@ All analysis runs on your own server, with no cloud services or paid APIs: speec
   - Recordings are never stored.
 - **Responsive UI** with light and dark mode, built without a frontend framework.
 
+## Demo
+
+[![Lazypilot logs in, follows the score trend from 47 to 88, opens the latest report and starts a new session for a software role, answering on camera with Next question](docs/screenshots/demo.gif)](docs/screenshots/demo.mp4)
+
+The account comes from `python manage.py seed_demo --username Lazypilot`, and the camera is Chrome's built-in test feed. Click for the [sharper video](docs/screenshots/demo.mp4).
+
 ## Screenshots
 
 | Interview | Report |
